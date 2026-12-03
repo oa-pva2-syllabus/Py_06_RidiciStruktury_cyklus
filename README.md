@@ -86,3 +86,9 @@ Do seznamu `mocniny` uložte všechny druhé mocniny přirozených čísel od 1 
 
 #### 19
 Spoříte `tydne` korun týdně. Cyklem `while` zjistěte, kolik týdnů musíte spořit, abyste měli alespoň `cil` korun, a výsledek uložte do `tydny`.
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
